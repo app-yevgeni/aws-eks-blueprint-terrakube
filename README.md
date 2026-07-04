@@ -9,23 +9,23 @@ Terrakube is an open-source platform for automating and collaborating on infrast
 
 🎯 Architecture Overview
 ```
-✅ Jobs
-✅ Executor
-✅ Open Registry
-✅ Cloud Storage
-✅ RDBMS
-✅ Security
-✅ CLI
+✔ Jobs
+✔ Executor
+✔ Open Registry
+✔ Cloud Storage
+✔ RDBMS
+✔ Security
+✔ CLI
 ```
 
 
 🧱 Features
 ```
-✔ Fully automated provisioning with Terraform
-✔ High availability using multiple subnets in different Availability Zones
-✔ Secure connectivity between Application and RDS
-✔ Configurable environment variables for database credentials
-✔ Easy to extend for other JSON data source
+✅ Fully automated provisioning with Terraform
+✅ High availability using multiple subnets in different Availability Zones
+✅ Secure connectivity between Application and RDS
+✅ Configurable environment variables for database credentials
+✅ Easy to extend for other JSON data source
 ```
 
 
