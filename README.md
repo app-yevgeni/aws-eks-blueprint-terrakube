@@ -3,18 +3,19 @@
 
 
 ## AWS | EKS BluePrint Terrakube
-Provisioning an Amazon Elastic Kubernetes Service (EKS) cluster using Terraform allows you to define your entire infrastructure (VPC, subnets, IAM roles, and the cluster itself) as code, ensuring repeatable, version-controlled, and automated deployments.
+Terrakube is an open-source platform for automating and collaborating on infrastructure as code tasks using Terraform or OpenTofu. It distinguishes itself by supporting customizable workflows, private registries, and integrations with version control systems. The platform also allows dynamic credential management and ephemeral workspaces, offering a secure and scalable alternative to proprietary tools like Terraform Enterprise.
 
 
 
 🎯 Architecture Overview
 ```
-✅ VPC containing , Public+Private Subnets , NAT Gateway
-✅ EKS Cluster Provisioner Workflow 
-✅ Minio S3 Object Storage 
-✅ Velero Disaster Recovery
-✅ Velero UI Interface
-✅ Local Exec ( Logical Workloads )
+✅ Jobs
+✅ Executor
+✅ Open Registry
+✅ Cloud Storage
+✅ RDBMS
+✅ Security
+✅ CLI
 ```
 
 
